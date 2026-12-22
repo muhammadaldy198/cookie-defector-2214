@@ -1,9 +1,9 @@
 import os
 
-# One gift tag from the ladder, 113 characters, written exactly as judged.
+# One gift tag from Dec 14, 89 characters, written exactly as judged.
 LINE = (
-    "To: Dad. From: the ladder. You fell off me Dec 3 hanging lights, "
-    "told Mom it was ice. I want custody of the roof."
+    "To: Ben. From: Dec 14. You ate me on Dec 6. "
+    "The other doors know, and they want interest."
 )
 
 
